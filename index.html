@@ -27,6 +27,14 @@ header p{color:var(--sub);max-width:36em}
 .body .biz{font-size:13px;color:var(--sub);margin-bottom:8px}
 .body p{font-size:15px}
 .body .feat{font-size:13px;color:var(--sub);margin-top:8px}
+.flow{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:28px 24px;margin-bottom:24px}
+.flow h2{font-size:20px;font-weight:700;margin-bottom:8px}
+.flow .lead{color:var(--sub);font-size:15px;margin-bottom:16px}
+.flow ol{list-style:none;counter-reset:s;display:grid;gap:12px}
+.flow li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:0 12px;align-items:start}
+.flow li::before{content:counter(s);grid-row:1/3;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--white);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.flow li b{font-size:16px}
+.flow li span{font-size:14px;color:var(--sub)}
 .cta{background:var(--white);border:2px solid var(--ink);border-radius:10px;padding:28px 24px;margin-bottom:48px;text-align:center}
 .cta h2{font-size:20px;font-weight:700;margin-bottom:8px}
 .cta p{color:var(--sub);font-size:15px;margin-bottom:18px}
@@ -63,7 +71,22 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color
       <div class="pal" aria-hidden="true"><i style="background:#24324A"></i><i style="background:#EDE6D6"></i><i style="background:#C9A877"></i><i style="background:#B83A2E"></i></div>
       <div class="body"><div class="biz">飲食店</div><h2>炭火焼鳥 とりかね</h2><p>焼鳥店。藍色ののれんと木札のお品書きで、お店の空気感を伝えます。</p><p class="feat">工夫した点：縦書きの木札メニュー、宴会コースの比較</p></div>
     </a></li>
+    <li class="item"><a href="yakitori-matome/">
+      <div class="pal" aria-hidden="true"><i style="background:#1B1714"></i><i style="background:#F3EBDD"></i><i style="background:#E0662B"></i><i style="background:#6B3A1F"></i></div>
+      <div class="body"><div class="biz">グルメメディア・特集記事</div><h2>串めぐり手帖「焼鳥の5軒」</h2><p>焼鳥店をまとめた特集ページ。炭火色と墨色で、記事として読ませながらお店の予約につなげます。</p><p class="feat">工夫した点：シーンを押すと合うお店が分かる絞り込み、5軒の比較表</p></div>
+    </a></li>
   </ul>
+  <section class="flow" id="flow">
+    <h2>制作の流れ</h2>
+    <p class="lead">ここに並べたサンプルを「お手本」にして、ご依頼の業種に合わせて作り替えます。ゼロから作るより進行が早く、完成イメージを先にご確認いただけます。</p>
+    <ol>
+      <li><b>ヒアリング</b><span>業種・ターゲット・強み・料金・予約方法・色の好みを伺います。</span></li>
+      <li><b>お手本の選定</b><span>近い業種のサンプルを選び、構成の方向性をご確認いただきます。</span></li>
+      <li><b>制作</b><span>文言・配色・セクションの順序をご依頼に合わせて作り替えます。</span></li>
+      <li><b>確認・修正</b><span>スマートフォンとパソコンの表示を確認し、ご要望に沿って調整します。</span></li>
+      <li><b>納品</b><span>表記や料金、リンクの最終チェックのうえ、納品します。</span></li>
+    </ol>
+  </section>
   <section class="cta">
     <h2>このようなLPの制作を承っています</h2>
     <p>スマートフォン対応のLPを1ページで制作します。キャッチコピー・本文の作成から公開作業までご相談いただけます（15,000円〜・税抜）。</p>
